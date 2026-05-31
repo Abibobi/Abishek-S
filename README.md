@@ -30,7 +30,7 @@ class AbishekS:
         self.role       = "AI / GenAI Engineer"
         self.education  = "B.Tech AI & Data Science — SNS College of Engineering (2022–2026)"
         self.focus      = ["NLP Pipelines", "Voice Synthesis", "Agentic AI", "RAG Systems"]
-        self.building   = "Voice Clone Studio w/ Svara TTS + Chatterbox Turbo"
+        self.building   = "Personalized Culinary Compass 2.0 — production-grade"
         self.hackathons = ["Google Gemini Challenge", "Dev Season of Code"]
         self.location   = "Coonoor, The Nilgiris, Tamil Nadu 🌿"
 
@@ -152,8 +152,8 @@ Always working on something new at the intersection of AI, NLP, and voice.
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Abibobi&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abibobi&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Abibobi&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+  <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Abibobi&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </div>
 
 <div align="center">
