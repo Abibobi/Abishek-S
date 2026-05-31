@@ -98,7 +98,7 @@ Multi-model voice synthesis platform for documentary-grade narration and multili
 ✅ Async audio pipeline with **Redis job queues**
 ✅ Script processing & voice profile management
 
-<a href="https://github.com/Abibobi/voice-clone-studio"><img src="https://img.shields.io/badge/🔗_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/Abibobi/voice_studio"><img src="https://img.shields.io/badge/🔗_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </td>
 <td width="50%">
