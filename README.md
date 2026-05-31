@@ -128,8 +128,8 @@ Full-stack AI vocabulary platform with intelligent spaced repetition.
 ✅ Priority-queue **SRS scheduling**
 ✅ Browser-native **TTS + STT** pronunciation tools
 
-<a href="https://github.com/Abibobi/smart-vocab-builder"><img src="https://img.shields.io/badge/🔗_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://smart-vocab-api.onrender.com"><img src="https://img.shields.io/badge/🌐_Live_Demo-4285F4?style=for-the-badge"/></a>
+<a href="https://github.com/Abibobi/Smart-vocabulary"><img src="https://img.shields.io/badge/🔗_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://smart-vocabulary.vercel.app/"><img src="https://img.shields.io/badge/🌐_Live_Demo-4285F4?style=for-the-badge"/></a>
 
 </td>
 <td width="50%">
